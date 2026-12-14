@@ -1,0 +1,25 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff4cf"><title>오늘의 행운은? · Lucky Paper Draw</title><link rel="stylesheet" href="/style.css"></head><body class="draw-body">
+<main class="draw-shell">
+  <header class="hero card">
+    <div class="topline"><span class="pill">♡ SPECIAL LUCKY EVENT</span><span class="tiny">HAVE A SWEET DAY</span></div>
+    <h1>오늘의 행운은?</h1><p class="eng-title">LUCKY PAPER DRAW</p>
+    <div class="hero-photo-wrap"><img class="hero-photo" src="/lucky-main.jpeg" alt="노란 패딩을 입고 웃는 아이"></div>
+    <p class="hero-caption">행운의 종이를 뽑아보세요! ♡</p><div class="doodle">♡　✿　୨୧　✿　♡</div>
+  </header>
+  <section class="card draw-card" id="setupPanel">
+    <div class="section-heading"><span class="sticker-icon">🎀</span><div><h2>PICK YOUR LUCK!</h2><p>오늘은 몇 장의 종이를 뽑을까요?</p></div></div>
+    <label class="field-label" for="quantity">추첨할 종이 수량</label>
+    <div class="quantity-row"><input id="quantity" type="number" min="1" max="10000" value="5" inputmode="numeric"><span>장</span></div>
+    <div class="quick-quantities"><button data-qty="1">1장</button><button data-qty="5">5장</button><button data-qty="10">10장</button><button data-qty="20">20장</button><button data-qty="50">50장</button><button data-qty="100">100장</button></div>
+    <button class="primary-button full" id="startDraw">✨　럭키드로우 시작!</button><p class="helper" id="drawMessage">행운의 종이는 한 장씩 공개돼요.</p>
+  </section>
+  <section class="card reveal-card hidden" id="revealPanel">
+    <span class="pill">LUCKY DRAW IN PROGRESS</span><h2 id="revealTitle">행운의 종이를 공개합니다!</h2><p class="subtle" id="progressText">공개된 종이 0 / 0장</p>
+    <div class="progress"><div id="progressBar"></div></div>
+    <div class="paper-stage" id="paperStage"><div class="paper-inner"><div class="paper-bow">🎀</div><p class="paper-small">LUCKY PAPER</p><div class="paper-question">?</div><p class="paper-note">두근두근… 다음 종이를 열어보세요!</p></div></div>
+    <button class="primary-button full" id="revealNext">🎁　다음 종이 공개하기</button>
+    <div class="revealed-list" id="revealedList"></div>
+    <div class="complete-box hidden" id="completeBox"><div class="confetti">🎉 ♡ 🎉</div><h3>모든 종이를 공개했어요!</h3><p>이번 추첨이 모두 끝났습니다.</p><button class="primary-button full" id="newDraw">다음 추첨 준비하기</button></div>
+  </section>
+  <footer>♡ THANK YOU FOR JOINING ♡<br><span>MADE WITH LOVE</span></footer>
+</main><script src="/draw.js"></script></body></html>
